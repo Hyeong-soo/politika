@@ -1,0 +1,75 @@
+[
+  {
+    "sha": "c966e43de96250a93b8f95ee0e15618d1b3c5b87",
+    "parents": [
+      "a524c7daddfcb46e5d6f4c171d7a4228d2419585",
+      "ea71a860d083d5bd4c10d431cab880706e2fbb75",
+      "30be65563df9d15af01ad1161d690c447a4a3d42"
+    ],
+    "author": "강은미",
+    "date": "2021-01-26T00:00:00+09:00",
+    "subject": "law: 중대재해처벌법 제정",
+    "kind": "law"
+  },
+  {
+    "sha": "30be65563df9d15af01ad1161d690c447a4a3d42",
+    "parents": [
+      "6b1b89bc409d3deeee7448a6483bf510307f8fab"
+    ],
+    "author": "한익스프레스",
+    "date": "2020-04-29T13:32:00+09:00",
+    "subject": "event: 이천 물류창고 화재",
+    "kind": "event"
+  },
+  {
+    "sha": "a524c7daddfcb46e5d6f4c171d7a4228d2419585",
+    "parents": [
+      "6b1b89bc409d3deeee7448a6483bf510307f8fab",
+      "f629c6b73a24e330ccf2a0f825e45555957ae924",
+      "2fd26bda2d9344cd35bddfd927462680030240c2",
+      "ea71a860d083d5bd4c10d431cab880706e2fbb75"
+    ],
+    "author": "이정미",
+    "date": "2019-01-15T00:00:00+09:00",
+    "subject": "law: 산업안전보건법 전부개정 (김용균법)",
+    "kind": "law"
+  },
+  {
+    "sha": "ea71a860d083d5bd4c10d431cab880706e2fbb75",
+    "parents": [
+      "6b1b89bc409d3deeee7448a6483bf510307f8fab"
+    ],
+    "author": "한국서부발전",
+    "date": "2018-12-11T03:23:00+09:00",
+    "subject": "event: 태안화력 김용균 사망사고",
+    "kind": "event"
+  },
+  {
+    "sha": "2fd26bda2d9344cd35bddfd927462680030240c2",
+    "parents": [
+      "6b1b89bc409d3deeee7448a6483bf510307f8fab"
+    ],
+    "author": "서울메트로",
+    "date": "2016-05-28T17:57:00+09:00",
+    "subject": "event: 구의역 스크린도어 사망사고",
+    "kind": "event"
+  },
+  {
+    "sha": "f629c6b73a24e330ccf2a0f825e45555957ae924",
+    "parents": [
+      "6b1b89bc409d3deeee7448a6483bf510307f8fab"
+    ],
+    "author": "청해진해운",
+    "date": "2014-04-16T08:48:00+09:00",
+    "subject": "event: 세월호 참사",
+    "kind": "event"
+  },
+  {
+    "sha": "6b1b89bc409d3deeee7448a6483bf510307f8fab",
+    "parents": [],
+    "author": "politika",
+    "date": "2014-01-01T00:00:00+09:00",
+    "subject": "initial: repo and baseline law",
+    "kind": "initial"
+  }
+]
